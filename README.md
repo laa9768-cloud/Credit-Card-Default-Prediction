@@ -16,8 +16,6 @@ classification model configurations.
 
 ## Project Files
 
-## Project Files
-
 - [Final Report](Final%20Project%20Write-up.pdf) – Complete project write-up, findings, interpretations, limitations, and next steps.
 
 - [Exploratory Data Analysis](Final_Project_Intro.ipynb) – Data cleaning, descriptive statistics, visualizations, and correlation analysis.
