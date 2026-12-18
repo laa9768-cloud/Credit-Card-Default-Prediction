@@ -16,14 +16,13 @@ classification model configurations.
 
 ## Project Files
 
-- [Final Report](Final_Report.pdf) – Complete project write-up,
-  findings, interpretations, limitations, and next steps.
+## Project Files
 
-- [Exploratory Data Analysis](EDA.ipynb) – Data cleaning,
-  descriptive statistics, visualizations, and correlation analysis.
+- [Final Report](Final%20Project%20Write-up.pdf) – Complete project write-up, findings, interpretations, limitations, and next steps.
 
-- [Predictive Modeling](Modeling.ipynb) – Model training,
-  evaluation, comparison, and feature importance analysis.
+- [Exploratory Data Analysis](Final_Project_Intro.ipynb) – Data cleaning, descriptive statistics, visualizations, and correlation analysis.
+
+- [Predictive Modeling](Final_Project_Modeling.ipynb) – Model training, evaluation, comparison, and feature importance analysis.
 
 ## Models Evaluated
 
